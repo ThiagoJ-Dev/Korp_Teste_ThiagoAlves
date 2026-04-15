@@ -1,0 +1,62 @@
+<mat-card style="padding: 20px; margin-top: 20px;">
+
+  <h2 style="margin-bottom: 20px; font-weight: 600;">📄 Notas</h2>
+
+  <p *ngIf="notas.length === 0" style="color: gray;">
+    Nenhuma nota encontrada
+  </p>
+
+  <div *ngFor="let n of notas" 
+       style="
+        border-radius: 12px;
+        padding: 16px;
+        margin-bottom: 16px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        border-left: 6px solid;
+        "
+       [style.borderLeftColor]="n.status === 'Aberta' ? '#4caf50' : '#e57373'">
+
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+
+      <strong style="font-size: 16px;">
+        Nota #{{ n.numero }}
+      </strong>
+
+      <span 
+        [style.background]="n.status === 'Aberta' ? '#e8f5e9' : '#ffebee'"
+        [style.color]="n.status === 'Aberta' ? '#2e7d32' : '#c62828'"
+        style="
+          padding: 4px 12px;
+          border-radius: 999px;
+          font-size: 12px;
+          font-weight: 600;
+        ">
+        {{ n.status }}
+      </span>
+
+    </div>
+
+    <div style="padding-left: 10px;">
+      <div *ngFor="let i of n.itens" style="font-size: 14px;">
+        {{ i.descricao || ('Produto ' + i.produtoId) }} — Qtd: {{ i.quantidade }}
+      </div>
+    </div>
+
+    <div style="margin-top: 10px;">
+      <button 
+        *ngIf="n.status === 'Aberta'" 
+        mat-raised-button 
+        color="primary" 
+        (click)="imprimir(n.id)"
+        style="border-radius: 20px; padding: 6px 16px; font-weight: 500;">
+        
+        🖨️ Imprimir Nota
+      </button>
+    </div>
+
+  </div>
+
+</mat-card>

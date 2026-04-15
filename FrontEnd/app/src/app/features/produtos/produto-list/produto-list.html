@@ -1,0 +1,83 @@
+<mat-card style="padding: 20px;">
+
+  <h2 style="margin-bottom: 20px; font-weight: 600;">📦 Produtos</h2>
+
+  <table mat-table [dataSource]="produtos" class="mat-elevation-z2" style="width: 100%; border-radius: 12px; overflow: hidden;">
+
+    <ng-container matColumnDef="id">
+      <th mat-header-cell *matHeaderCellDef>ID</th>
+      <td mat-cell *matCellDef="let row">{{ row.id }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="codigo">
+      <th mat-header-cell *matHeaderCellDef>Código</th>
+      <td mat-cell *matCellDef="let row">{{ row.codigo }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="descricao">
+      <th mat-header-cell *matHeaderCellDef>Descrição</th>
+      <td mat-cell *matCellDef="let row" style="font-weight: 500;">
+        {{ row.descricao }}
+      </td>
+    </ng-container>
+
+    <ng-container matColumnDef="saldo">
+      <th mat-header-cell *matHeaderCellDef>Saldo</th>
+      <td mat-cell *matCellDef="let row">
+
+        <span [style.color]="row.saldo <= 0 ? '#c62828' : (row.saldo <= 5 ? '#f9a825' : '#2e7d32')" style="font-weight: 600;">
+
+          {{ row.saldo }}
+
+        </span>
+
+      </td>
+    </ng-container>
+
+    <ng-container matColumnDef="acoes">
+      <th mat-header-cell *matHeaderCellDef>Ações</th>
+      <td mat-cell *matCellDef="let row">
+
+        <button mat-stroked-button color="primary" (click)="editar(row)" style="border-radius: 20px;">
+
+          ✏️ Editar
+        </button>
+
+      </td>
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="['id','codigo','descricao','saldo','acoes']"></tr>
+    <tr mat-row *matRowDef="let row; columns: ['id','codigo','descricao','saldo','acoes'];" style="transition: 0.2s;">
+    </tr>
+
+  </table>
+
+</mat-card>
+
+<mat-card *ngIf="produtoSelecionado" style="margin-top: 20px; padding: 20px;">
+
+  <h3 style="margin-bottom: 15px;">✏️ Editar Produto</h3>
+
+  <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+
+    <input [(ngModel)]="produtoSelecionado.codigo" placeholder="Código" style="padding: 8px; border-radius: 6px; border: 1px solid #ccc;">
+
+    <input [(ngModel)]="produtoSelecionado.descricao" placeholder="Descrição" style="padding: 8px; border-radius: 6px; border: 1px solid #ccc;">
+
+    <input [(ngModel)]="produtoSelecionado.saldo" type="number" style="padding: 8px; border-radius: 6px; border: 1px solid #ccc;">
+
+  </div>
+
+  <div style="margin-top: 15px; display: flex; gap: 10px;">
+
+    <button mat-raised-button color="primary" (click)="salvarEdicao()">
+      💾 Salvar
+    </button>
+
+    <button mat-raised-button color="warn" (click)="cancelarEdicao()">
+      ❌ Cancelar
+    </button>
+
+  </div>
+
+</mat-card>

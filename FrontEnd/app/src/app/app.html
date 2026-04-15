@@ -1,0 +1,33 @@
+<div class="container">
+
+  <div class="header">
+
+    <h1 class="titulo">💼 Sistema de Faturamento</h1>
+
+    <div style="display: flex; justify-content: center; margin-bottom: 20px;"> <button (click)="toggleTema()" mat-raised-button color="primary"> 🌙 Alternar Tema </button> </div>
+
+  </div>
+
+  <div class="secao">
+    <app-dashboard></app-dashboard>
+  </div>
+
+  <div class="secao">
+    <div class="secao-header">
+      <h2>📦 Produtos</h2>
+    </div>
+
+    <app-produto-form></app-produto-form>
+    <app-produto-list></app-produto-list>
+  </div>
+
+  <div class="secao">
+    <div class="secao-header">
+      <h2>🧾 Notas</h2>
+    </div>
+
+    <app-nota-form></app-nota-form>
+    <app-nota-list></app-nota-list>
+  </div>
+
+</div>

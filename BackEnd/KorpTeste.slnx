@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EstoqueService/EstoqueService.csproj" />
+  <Project Path="FaturamentoService/FaturamentoService.csproj" Id="6fbc3680-f246-45f3-8726-031ce9ceeef4" />
+</Solution>

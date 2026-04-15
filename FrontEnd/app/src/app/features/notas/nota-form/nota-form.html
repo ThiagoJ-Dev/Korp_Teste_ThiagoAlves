@@ -1,0 +1,105 @@
+<mat-card style="padding: 20px; display: flex; flex-direction: column; gap: 20px;">
+
+  <h2 style="font-weight: 600;">🧾 Criar Nota</h2>
+
+  <div style="display: flex; gap: 16px; flex-wrap: wrap; align-items: center;">
+
+    <mat-form-field appearance="outline" style="flex: 1; min-width: 200px;">
+      <mat-label>Produto</mat-label>
+      <mat-select [(ngModel)]="item.produtoId">
+
+        <!-- 🔥 ALTERADO AQUI -->
+        <mat-option [value]="null" disabled>
+          Selecione
+        </mat-option>
+
+        @for (p of produtos; track p.id) {
+        <mat-option [value]="p.id" [disabled]="p.saldo === 0">
+          {{ p.descricao }} (Estoque: {{ p.saldo }})
+        </mat-option>
+        }
+
+      </mat-select>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" style="width: 140px;">
+      <mat-label>Quantidade</mat-label>
+      <input matInput type="number" [(ngModel)]="item.quantidade">
+    </mat-form-field>
+
+    <button mat-raised-button color="primary" (click)="adicionarItem()" [disabled]="loading" style="height: 56px; border-radius: 12px;">
+      ➕ Adicionar
+    </button>
+
+  </div>
+
+  <div>
+
+    <h3 style="margin-bottom: 10px;">Itens da Nota</h3>
+
+    @if (itens.length === 0) {
+    <p style="color: gray;">Nenhum item adicionado</p>
+    }
+
+    @for (i of itens; track $index) {
+    <div style="
+    padding: 10px;
+    border-radius: 8px;
+    background: #f9f9f9;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+  ">
+
+      <div>
+        <span>{{ i.descricao }}</span>
+        <strong style="margin-left: 8px;">x{{ i.quantidade }}</strong>
+      </div>
+
+      <button mat-icon-button color="warn" (click)="removerItem($index)">
+        <mat-icon>close</mat-icon>
+      </button>
+
+    </div>
+    }
+
+    @if (itens.length > 0) {
+    <div style="
+        margin-top: 10px;
+        font-weight: 600;
+        font-size: 15px;
+      ">
+      <div style="
+        margin-top: 10px;
+        font-weight: 600;
+        font-size: 15px;
+        color: #2e7d32;
+      ">
+        Total: {{ totalItens }} itens
+      </div>
+    </div>
+    }
+
+  </div>
+
+  <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+
+    <button mat-raised-button color="accent" (click)="criarNota()" [disabled]="loading" style="border-radius: 12px;">
+      📄 Criar Nota
+    </button>
+
+    @if (notaCriadaId !== null) {
+    <button mat-raised-button color="warn" (click)="imprimirNota()" [disabled]="loading" style="border-radius: 12px;">
+      🖨 Imprimir Nota
+    </button>
+    }
+
+  </div>
+
+  @if (loading) {
+  <p style="color: #555;">Processando...</p>
+  }
+
+</mat-card>

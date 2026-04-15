@@ -1,0 +1,501 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\estoqueservice\\migrations\\20260414203210_initialdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|solutionrelative:estoqueservice\\migrations\\20260414203210_initialdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\faturamentoservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\faturamentoservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\application\\services\\notaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\application\\services\\notaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\application\\dtos\\produtodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\application\\dtos\\produtodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\application\\dtos\\notaresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\application\\dtos\\notaresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\application\\dtos\\notacreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\application\\dtos\\notacreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\application\\dtos\\itemnotadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\application\\dtos\\itemnotadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\infrastructure\\clients\\estoqueclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\infrastructure\\clients\\estoqueclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\domain\\entities\\itemnota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\domain\\entities\\itemnota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\estoqueservice\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|solutionrelative:estoqueservice\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\estoqueservice\\application\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|solutionrelative:estoqueservice\\application\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\estoqueservice\\application\\interfaces\\iprodutoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|solutionrelative:estoqueservice\\application\\interfaces\\iprodutoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\application\\dtos\\responsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\application\\dtos\\responsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\application\\dtos\\responsedtoproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\application\\dtos\\responsedtoproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\estoqueservice\\infrastructure\\interfaces\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|solutionrelative:estoqueservice\\infrastructure\\interfaces\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\application\\interfaces\\inotaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\application\\interfaces\\inotaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\estoqueservice\\infrastructure\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|solutionrelative:estoqueservice\\infrastructure\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\domain\\entities\\notafiscal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\domain\\entities\\notafiscal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\domain\\entities\\idempot\u00EAncia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\domain\\entities\\idempot\u00EAncia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\controllers\\notascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\controllers\\notascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\estoqueservice\\domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|solutionrelative:estoqueservice\\domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\estoqueservice\\application\\dtos\\produtoresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|solutionrelative:estoqueservice\\application\\dtos\\produtoresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\estoqueservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|solutionrelative:estoqueservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Migrations\\20260409115107_AddIdempotenciaTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FaturamentoService\\Migrations\\20260409115107_AddIdempotenciaTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Migrations\\20260409113525_Idempotencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FaturamentoService\\Migrations\\20260409113525_Idempotencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\estoqueservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{45E8083A-2663-4DF8-1BFD-2DDC61F7FB57}|EstoqueService\\EstoqueService.csproj|solutionrelative:estoqueservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|c:\\users\\ta314\\desktop\\cristech\\korpteste\\faturamentoservice\\migrations\\20260414203022_initialdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBC3680-F246-45F3-8726-031CE9CEEEF4}|FaturamentoService\\FaturamentoService.csproj|solutionrelative:faturamentoservice\\migrations\\20260414203022_initialdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260414203210_InitialDb.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Migrations\\20260414203210_InitialDb.cs",
+              "RelativeDocumentMoniker": "EstoqueService\\Migrations\\20260414203210_InitialDb.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Migrations\\20260414203210_InitialDb.cs",
+              "RelativeToolTip": "EstoqueService\\Migrations\\20260414203210_InitialDb.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA4wCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T20:32:10.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20260414203022_InitialDb.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Migrations\\20260414203022_InitialDb.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Migrations\\20260414203022_InitialDb.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Migrations\\20260414203022_InitialDb.cs",
+              "RelativeToolTip": "FaturamentoService\\Migrations\\20260414203022_InitialDb.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T20:30:22.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotaService.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\Services\\NotaService.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Application\\Services\\NotaService.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\Services\\NotaService.cs",
+              "RelativeToolTip": "FaturamentoService\\Application\\Services\\NotaService.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:07:11.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ItemNotaDto.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\DTOs\\ItemNotaDto.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Application\\DTOs\\ItemNotaDto.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\DTOs\\ItemNotaDto.cs",
+              "RelativeToolTip": "FaturamentoService\\Application\\DTOs\\ItemNotaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:05:26.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NotaCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\DTOs\\NotaCreateDto.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Application\\DTOs\\NotaCreateDto.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\DTOs\\NotaCreateDto.cs",
+              "RelativeToolTip": "FaturamentoService\\Application\\DTOs\\NotaCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:04:40.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NotaResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\DTOs\\NotaResponseDto.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Application\\DTOs\\NotaResponseDto.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\DTOs\\NotaResponseDto.cs",
+              "RelativeToolTip": "FaturamentoService\\Application\\DTOs\\NotaResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:05:48.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FaturamentoService.csproj",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\FaturamentoService.csproj",
+              "RelativeDocumentMoniker": "FaturamentoService\\FaturamentoService.csproj",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\FaturamentoService.csproj",
+              "RelativeToolTip": "FaturamentoService\\FaturamentoService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-14T20:10:57.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EstoqueClient.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Infrastructure\\Clients\\EstoqueClient.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Infrastructure\\Clients\\EstoqueClient.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Infrastructure\\Clients\\EstoqueClient.cs",
+              "RelativeToolTip": "FaturamentoService\\Infrastructure\\Clients\\EstoqueClient.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:13:17.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProdutoDto.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\DTOs\\ProdutoDto.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Application\\DTOs\\ProdutoDto.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\DTOs\\ProdutoDto.cs",
+              "RelativeToolTip": "FaturamentoService\\Application\\DTOs\\ProdutoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T20:12:51.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\appsettings.json",
+              "RelativeDocumentMoniker": "FaturamentoService\\appsettings.json",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\appsettings.json",
+              "RelativeToolTip": "FaturamentoService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-09T10:47:46.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ItemNota.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Domain\\Entities\\ItemNota.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Domain\\Entities\\ItemNota.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Domain\\Entities\\ItemNota.cs",
+              "RelativeToolTip": "FaturamentoService\\Domain\\Entities\\ItemNota.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:45:44.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "EstoqueService\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "EstoqueService\\Controllers\\ProdutosController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAA0wHkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T11:27:40.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Application\\Services\\ProdutoService.cs",
+              "RelativeDocumentMoniker": "EstoqueService\\Application\\Services\\ProdutoService.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Application\\Services\\ProdutoService.cs",
+              "RelativeToolTip": "EstoqueService\\Application\\Services\\ProdutoService.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAUwIEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T12:19:33.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Application\\Interfaces\\IProdutoService.cs",
+              "RelativeDocumentMoniker": "EstoqueService\\Application\\Interfaces\\IProdutoService.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Application\\Interfaces\\IProdutoService.cs",
+              "RelativeToolTip": "EstoqueService\\Application\\Interfaces\\IProdutoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T19:05:36.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\DTOs\\ResponseDto.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Application\\DTOs\\ResponseDto.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\DTOs\\ResponseDto.cs",
+              "RelativeToolTip": "FaturamentoService\\Application\\DTOs\\ResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T20:13:35.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ResponseDtoProduto.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\DTOs\\ResponseDtoProduto.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Application\\DTOs\\ResponseDtoProduto.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\DTOs\\ResponseDtoProduto.cs",
+              "RelativeToolTip": "FaturamentoService\\Application\\DTOs\\ResponseDtoProduto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T20:13:12.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Infrastructure\\Interfaces\\IProdutoRepository.cs",
+              "RelativeDocumentMoniker": "EstoqueService\\Infrastructure\\Interfaces\\IProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Infrastructure\\Interfaces\\IProdutoRepository.cs",
+              "RelativeToolTip": "EstoqueService\\Infrastructure\\Interfaces\\IProdutoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:33:21.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "INotaService.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\Interfaces\\INotaService.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Application\\Interfaces\\INotaService.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Application\\Interfaces\\INotaService.cs",
+              "RelativeToolTip": "FaturamentoService\\Application\\Interfaces\\INotaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:06:37.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Infrastructure\\Repositories\\ProdutoRepository.cs",
+              "RelativeDocumentMoniker": "EstoqueService\\Infrastructure\\Repositories\\ProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Infrastructure\\Repositories\\ProdutoRepository.cs",
+              "RelativeToolTip": "EstoqueService\\Infrastructure\\Repositories\\ProdutoRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T12:21:18.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "NotaFiscal.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Domain\\Entities\\NotaFiscal.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Domain\\Entities\\NotaFiscal.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Domain\\Entities\\NotaFiscal.cs",
+              "RelativeToolTip": "FaturamentoService\\Domain\\Entities\\NotaFiscal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:45:16.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Idempot\u00EAncia.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Domain\\Entities\\Idempot\u00EAncia.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Domain\\Entities\\Idempot\u00EAncia.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Domain\\Entities\\Idempot\u00EAncia.cs",
+              "RelativeToolTip": "FaturamentoService\\Domain\\Entities\\Idempot\u00EAncia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:33:52.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NotasController.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Controllers\\NotasController.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Controllers\\NotasController.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Controllers\\NotasController.cs",
+              "RelativeToolTip": "FaturamentoService\\Controllers\\NotasController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAkwGEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:08:10.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Domain\\Entities\\Produto.cs",
+              "RelativeDocumentMoniker": "EstoqueService\\Domain\\Entities\\Produto.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Domain\\Entities\\Produto.cs",
+              "RelativeToolTip": "EstoqueService\\Domain\\Entities\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T12:04:32.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProdutoResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Application\\DTOs\\ProdutoResponseDto.cs",
+              "RelativeDocumentMoniker": "EstoqueService\\Application\\DTOs\\ProdutoResponseDto.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Application\\DTOs\\ProdutoResponseDto.cs",
+              "RelativeToolTip": "EstoqueService\\Application\\DTOs\\ProdutoResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:57:29.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Program.cs",
+              "RelativeDocumentMoniker": "EstoqueService\\Program.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\Program.cs",
+              "RelativeToolTip": "EstoqueService\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAABUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:18:59.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Program.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Program.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Program.cs",
+              "RelativeToolTip": "FaturamentoService\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAIwDcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:48:12.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260409115107_AddIdempotenciaTable.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Migrations\\20260409115107_AddIdempotenciaTable.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Migrations\\20260409115107_AddIdempotenciaTable.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Migrations\\20260409115107_AddIdempotenciaTable.cs",
+              "RelativeToolTip": "FaturamentoService\\Migrations\\20260409115107_AddIdempotenciaTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:51:07.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20260409113525_Idempotencia.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Migrations\\20260409113525_Idempotencia.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Migrations\\20260409113525_Idempotencia.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Migrations\\20260409113525_Idempotencia.cs",
+              "RelativeToolTip": "FaturamentoService\\Migrations\\20260409113525_Idempotencia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:35:25.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FaturamentoService\\Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\FaturamentoService\\Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "FaturamentoService\\Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAgwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:46:21.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\appsettings.json",
+              "RelativeDocumentMoniker": "EstoqueService\\appsettings.json",
+              "ToolTip": "C:\\Users\\ta314\\Desktop\\CrisTech\\KorpTeste\\EstoqueService\\appsettings.json",
+              "RelativeToolTip": "EstoqueService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-09T05:17:57.451Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
